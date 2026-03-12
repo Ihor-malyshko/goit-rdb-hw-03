@@ -1,0 +1,23 @@
+-- Task01
+-- SELECT * FROM mydb.products;
+-- SELECT name, phone FROM mydb.shippers;
+
+-- Task02
+-- SELECT AVG(price), MAX(price), MIN(price)
+-- FROM mydb.products;
+
+-- Task03
+-- SELECT DISTINCT category_id, price
+-- FROM mydb.products
+-- ORDER BY price DESC
+-- LIMIT 10;
+
+-- Task04
+-- SELECT COUNT(*)
+-- FROM mydb.products
+-- WHERE price >= 20 AND price <= 100;
+
+-- Task05
+SELECT supplier_id, COUNT(*) AS product_count, AVG(price) AS avg_price
+FROM mydb.products
+GROUP BY supplier_id;
